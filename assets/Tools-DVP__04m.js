@@ -1,0 +1,1 @@
+import{c as e}from"./index-C2BEU0jp.js";var t=e(`<div>Tools Pages is building~`),n=()=>t();export{n as Tools,n as default};
